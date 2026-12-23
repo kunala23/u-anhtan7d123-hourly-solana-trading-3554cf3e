@@ -1,0 +1,5 @@
+# Hourly Solana Trading Bot
+
+[![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e) [![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/kunala23/u-anhtan7d123-hourly-solana-trading-3554cf3e/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e/leaderboard) [![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/kunala23/u-anhtan7d123-hourly-solana-trading-3554cf3e/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+
+Paper-trading bot for the bars-replay/v1 hourly Solana challenge; no real funds. Long-only momentum: buys when the 24-bar return exceeds +1.5% and the fast EMA (6) is above the slow EMA (18), at most three positions; exits on an 8% trailing stop, a 12% hard stop, or a trend flip. Deterministic: no clock, environment, or randomness. Run with `node main.ts` under the harness; `vendor/makefun-bars.ts` is the kit SDK.
